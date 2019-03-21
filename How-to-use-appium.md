@@ -30,4 +30,4 @@ If you have installed the nodejs, follow the steps below
 ```
 
 If Appium is running well, you can see the below command.
-
+[[images/appium.png]]
