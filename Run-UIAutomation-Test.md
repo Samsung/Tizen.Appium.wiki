@@ -3,8 +3,8 @@ Below is an image of Appium Project running.
 
 [[images/appium_test.gif]]
 
-### You can run UI Automation test with Xamarin Application on Tizen
-If you create a Xamarin app, you can run it on Tizen, Android and IOS.
+### You can run UI Automation test with Test Application on Tizen
+If you create a Xamarin, ElmSharp and NUI app, you can run it on Tizen, Android and IOS.
 In addition, you can also use Appium for automatic UI test and verify your app. Of course on Tizen.
 The setting process can be a bit cumbersome, but this will change your coding life way better.
 
