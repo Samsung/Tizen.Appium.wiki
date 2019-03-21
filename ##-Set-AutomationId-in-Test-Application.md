@@ -38,43 +38,57 @@ You should set the `AutomationId` like below code.
 
 ##ElmSharp
 ```c#
+var label = new Label(window)
+{
+    AlignmentX = 0.5,
+    AlignmentY = 0.5,
+    WeightX = 1,
+    WeightY = 1,
+    Text = "Welcome to Xamarin Forms!",
+    AutomationId = "label"
+};
+var test = new Label(window)
+{
+    AlignmentX = 0.5,
+    AlignmentY = 0.5,
+    WeightX = 1,
+    WeightY = 1,
+    Text = "test",
+    Color = Color.Black,
+    AutomationId = "test"
+};
+
+var button = new Button(window)
+{
+    AlignmentX = -1,
+    AlignmentY = -1,
+    WeightX = 1,
+    WeightY = 1,
+    Text = "button",
+    AutomationId = "button"
+};
 ```
 
 ##NUI
 ```c#
-Window.Instance.KeyEvent += OnKeyEvent;
 
 TableView contentContainer = new TableView(3, 1);
 
 TextLabel text = new TextLabel("Hello Tizen NUI World");
-text.HorizontalAlignment = HorizontalAlignment.Center;
-text.VerticalAlignment = VerticalAlignment.Center;
-text.TextColor = Color.White;
-text.PointSize = 12.0f;
 text.HeightResizePolicy = ResizePolicyType.FillToParent;
 text.WidthResizePolicy = ResizePolicyType.FillToParent;
 text.AutomationId = "text";
 
 TextLabel test = new TextLabel("test");
-test.HorizontalAlignment = HorizontalAlignment.Center;
-test.VerticalAlignment = VerticalAlignment.Center;
-test.TextColor = Color.White;
-test.PointSize = 10.0f;
 test.HeightResizePolicy = ResizePolicyType.FillToParent;
 test.WidthResizePolicy = ResizePolicyType.FillToParent;
 test.AutomationId = "test";
 
 PushButton button = new PushButton();
-button.LabelText = "Button";
 button.HeightResizePolicy = ResizePolicyType.FillToParent;
 button.WidthResizePolicy = ResizePolicyType.FillToParent;
+button.LabelText = "Button";
 button.AutomationId = "button";
-
-button.Clicked += (s, e) =>
-{
-    test.Text = "button clicked";
-    return true;
-};
 
 contentContainer.AddChild(text, new TableView.CellPosition(0));
 contentContainer.AddChild(test, new TableView.CellPosition(1));
