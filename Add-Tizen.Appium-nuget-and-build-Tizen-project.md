@@ -1,9 +1,13 @@
 Before building the Tizen project, you need to add Tizen.Appium nuget.
 
 1. Find Tizen.Appium nuget and install it.
+
 [Image]
 
-2. Add initialize code like followings based on the UI framework type of the application.
+2. The following screenshot shows the `UITEST` compiler variable set for Debug builds.
+![image](https://user-images.githubusercontent.com/16184582/54740402-a4319500-4bfe-11e9-83ac-17a86aef25b4.png)
+
+3. Add initialize code like followings based on the UI framework type of the application.
    - Add `TizenAppium.StartService();` under `OnCreate()` method.
 
 ### Xamarin.Forms
