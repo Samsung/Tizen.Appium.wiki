@@ -1,5 +1,6 @@
 If you run the Appium project, you can control the app according to the created script.<br>
 Below is an image of Appium Project running.
+
 [[images/appium_test.gif]]
 
 ### You can run UI Automation test with Xamarin Application on Tizen
@@ -12,4 +13,4 @@ You can test not only the simple app, but also the complex app.
 
 <b>Start it now.</b>
 
-[[calculator.gif]]
+[[images/calculator.gif]]
