@@ -15,7 +15,9 @@ class Program : global::Xamarin.Forms.Platform.Tizen.FormsApplication
     protected override void OnCreate()
     {
         base.OnCreate();
+#if UITEST
         TizenAppium.StartService();
+#endif
         LoadApplication(new App());
     }
 
@@ -38,7 +40,9 @@ class App : CoreUIApplication
         protected override void OnCreate()
         {
             base.OnCreate();
+#if UITEST
             TizenAppium.StartService(AppType.ElmSharp);
+#endif
             Initialize();
         }
 
@@ -65,7 +69,9 @@ class Program : NUIApplication
     protected override void OnCreate()
     {
         base.OnCreate();
+#if UITEST
         TizenAppium.StartService(AppType.NUI);
+#endif
         Initialize();
     }
 
