@@ -41,6 +41,7 @@ You should set the `AutomationId` like below code.
 ```
 
 ##NUI
+```c#
 Window.Instance.KeyEvent += OnKeyEvent;
 
 TableView contentContainer = new TableView(3, 1);
@@ -80,6 +81,4 @@ contentContainer.AddChild(test, new TableView.CellPosition(1));
 contentContainer.AddChild(button, new TableView.CellPosition(2));
 
 Window.Instance.Add(contentContainer);
-```c#
-
 ```
