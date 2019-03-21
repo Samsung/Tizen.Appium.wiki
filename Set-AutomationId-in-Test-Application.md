@@ -2,7 +2,7 @@ Appium uses `AutomationId` to find information of each element of an app.
 Therefore, the `AutomationId` must be set in the elements of the Test Application.
 I created the xamarin sample app(AppiumTest) which sets the `AutomationId` on each element.<br>
 You should set the `AutomationId` like below code.
-> The value of each `AutomationId` should be different.
+> The value of each `AutomationId` should be unique.
 
 ## Xamarin.Forms
 
