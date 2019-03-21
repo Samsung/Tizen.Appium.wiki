@@ -4,7 +4,8 @@ I created the xamarin sample app(AppiumTest) which sets the `AutomationId` on ea
 You should set the `AutomationId` like below code.
 > The value of each `AutomationId` should be different.
 
-##Xamarin.Forms
+## Xamarin.Forms
+
 ```xml
 <ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
@@ -36,7 +37,7 @@ You should set the `AutomationId` like below code.
 </ContentPage>
 ```
 
-##ElmSharp
+## ElmSharp
 ```c#
 var label = new Label(window)
 {
@@ -69,7 +70,7 @@ var button = new Button(window)
 };
 ```
 
-##NUI
+## NUI
 ```c#
 
 TableView contentContainer = new TableView(3, 1);
