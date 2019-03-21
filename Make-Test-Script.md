@@ -8,12 +8,12 @@ Follow the steps below
 2. Install nuget `Appium.Webdriver`
 [[images/appium_webdriver_nuget.png]]
 
-5. Initialize TizenDriver and set DesiredCapabilities like below code.
+5. Initialize TizenDriver and set AppiumOptions like below code.
 
-    ```csharp
+    ```c#
         static void Main(string[] args)
         {
-			AppiumOptions appiumOptions = new AppiumOptions();
+	    AppiumOptions appiumOptions = new AppiumOptions();
             appiumOptions.AddAdditionalCapability("platformName", "Tizen");
             appiumOptions.AddAdditionalCapability("deviceName", "emulator-26101");
             appiumOptions.AddAdditionalCapability("appPackage", "org.tizen.example.NUIApp");
