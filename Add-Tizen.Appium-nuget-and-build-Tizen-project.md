@@ -65,7 +65,7 @@ class Program : NUIApplication
     protected override void OnCreate()
     {
         base.OnCreate();
-        TizenAppium.StartService(AppType.NUI); // `AppType.NUI` is required.
+        TizenAppium.StartService(AppType.NUI);
         Initialize();
     }
 
