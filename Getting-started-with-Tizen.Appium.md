@@ -1,5 +1,5 @@
-`Tizen.Appium` is a service library that supports running Appium for Tizen applications.
-Three types of the UI framework including `ElmSharp`, `NUI`, and `Xamarin.Forms` are supported.
+`Tizen.Appium` is a service library that supports running Appium for Tizen .NET applications.
+Three types of the Tizen .NET application models - `ElmSharp`, `NUI`, and `Xamarin.Forms` - are supported.
 
 - ### [How to use appium](https://github.com/Samsung/Tizen.Appium/wiki/How-to-use-appium)
 
