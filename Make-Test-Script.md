@@ -15,7 +15,7 @@ Follow the steps below
     ```c#
         static void Main(string[] args)
         {
-	    AppiumOptions appiumOptions = new AppiumOptions();
+            AppiumOptions appiumOptions = new AppiumOptions();
             appiumOptions.AddAdditionalCapability("platformName", "Tizen");
             appiumOptions.AddAdditionalCapability("deviceName", "emulator-26101");
             appiumOptions.AddAdditionalCapability("appPackage", "org.tizen.example.NUIApp");
