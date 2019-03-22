@@ -10,7 +10,7 @@ Follow the steps below
 
 [[images/appium_webdriver_nuget.png]]
 
-5. Initialize TizenDriver and set AppiumOptions like below code.
+3. Initialize TizenDriver and set AppiumOptions like below code.
 
     ```c#
         static void Main(string[] args)
