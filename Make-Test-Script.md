@@ -5,9 +5,8 @@ Appium supports various client libraries. Currently, we are providing .NET clien
 Follow the steps below
 1. Create a test script Project(Appium).
 
-2. Install nuget `Appium.Webdriver`
-
-> Tizen driver is supported from `Appium.WebDriver 4.0.0.2-beta`.
+2. Install nuget [`Appium.Webdriver`](https://www.nuget.org/packages/Appium.WebDriver/)
+> Tizen driver is supported from `Appium.WebDriver 4.0.0.2-beta`. Therefore, we recommend that you use the version or later.
 
 [[images/appium_webdriver_nuget.png]]
 
