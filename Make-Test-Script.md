@@ -6,6 +6,9 @@ Follow the steps below
 1. Create a test script Project(Appium).
 
 2. Install nuget `Appium.Webdriver`
+
+> Tizen driver is supported from `Appium.WebDriver 4.0.0.2-beta`.
+
 [[images/appium_webdriver_nuget.png]]
 
 5. Initialize TizenDriver and set AppiumOptions like below code.
